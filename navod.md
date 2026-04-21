@@ -1,0 +1,2 @@
+# Hadej-cislo
+Tento projekt je jednoduchá hra v Pythonu s názvem „Hádej číslo“. Program náhodně vygeneruje číslo od 1 do 100 a úkolem hráče je toto číslo uhodnout. Po každém pokusu program napoví, zda má hráč zadat větší nebo menší číslo. Hra pokračuje, dokud hráč správné číslo neuhodne. Na konci program vypíše počet pokusů, které hráč potřeboval. Projekt využívá základní prvky programování, jako jsou podmínky, cykly a práce s náhodnými čísly.
